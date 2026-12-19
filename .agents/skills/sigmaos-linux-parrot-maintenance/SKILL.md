@@ -1,6 +1,6 @@
 ---
 name: sigmaos-linux-parrot-maintenance
-description: Maintain SigmaOS-linux-parrot (system): SigmaOS component: SigmaOS-linux-parrot
+description: "Maintain SigmaOS-linux-parrot (system): SigmaOS component: SigmaOS-linux-parrot"
 ---
 
 # SigmaOS-linux-parrot Maintenance & Parity Skill
