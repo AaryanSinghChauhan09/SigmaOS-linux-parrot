@@ -1,6 +1,6 @@
 # SigmaOS-linux-parrot
 
-SigmaOS component: SigmaOS-linux-parrot
+Linux distribution persona for SigmaOS.
 
 ## Overview
 
